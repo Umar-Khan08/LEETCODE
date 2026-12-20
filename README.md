@@ -855,4 +855,8 @@ This repository stores all my leetcode problems solved.
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Umar-Khan08/LEETCODE/tree/master/0881-boats-to-save-people) |
+## Database
+|  |
+| ------- |
+| [1667-fix-names-in-a-table](https://github.com/Umar-Khan08/LEETCODE/tree/master/1667-fix-names-in-a-table) |
 <!---LeetCode Topics End-->
