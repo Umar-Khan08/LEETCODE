@@ -54,6 +54,7 @@ This repository stores all my leetcode problems solved.
 | [0999-available-captures-for-rook](https://github.com/Umar-Khan08/LEETCODE/tree/master/0999-available-captures-for-rook) |
 | [1004-max-consecutive-ones-iii](https://github.com/Umar-Khan08/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/Umar-Khan08/LEETCODE/tree/master/1046-last-stone-weight) |
+| [1051-height-checker](https://github.com/Umar-Khan08/LEETCODE/tree/master/1051-height-checker) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Umar-Khan08/LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Umar-Khan08/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -323,6 +324,7 @@ This repository stores all my leetcode problems solved.
 | [0506-relative-ranks](https://github.com/Umar-Khan08/LEETCODE/tree/master/0506-relative-ranks) |
 | [0881-boats-to-save-people](https://github.com/Umar-Khan08/LEETCODE/tree/master/0881-boats-to-save-people) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Umar-Khan08/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1051-height-checker](https://github.com/Umar-Khan08/LEETCODE/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Umar-Khan08/LEETCODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Umar-Khan08/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Umar-Khan08/LEETCODE/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -503,6 +505,7 @@ This repository stores all my leetcode problems solved.
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/Umar-Khan08/LEETCODE/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Umar-Khan08/LEETCODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Sliding Window
 |  |
@@ -597,6 +600,7 @@ This repository stores all my leetcode problems solved.
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Umar-Khan08/LEETCODE/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Umar-Khan08/LEETCODE/tree/master/1051-height-checker) |
 ## Monotonic Stack
 |  |
 | ------- |
