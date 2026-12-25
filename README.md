@@ -52,6 +52,7 @@ This repository stores all my leetcode problems solved.
 | [0904-fruit-into-baskets](https://github.com/Umar-Khan08/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/Umar-Khan08/LEETCODE/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/Umar-Khan08/LEETCODE/tree/master/0930-binary-subarrays-with-sum) |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0999-available-captures-for-rook](https://github.com/Umar-Khan08/LEETCODE/tree/master/0999-available-captures-for-rook) |
 | [1004-max-consecutive-ones-iii](https://github.com/Umar-Khan08/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1046-last-stone-weight](https://github.com/Umar-Khan08/LEETCODE/tree/master/1046-last-stone-weight) |
@@ -155,6 +156,7 @@ This repository stores all my leetcode problems solved.
 | [0148-sort-list](https://github.com/Umar-Khan08/LEETCODE/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/Umar-Khan08/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -237,6 +239,7 @@ This repository stores all my leetcode problems solved.
 | [0504-base-7](https://github.com/Umar-Khan08/LEETCODE/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/Umar-Khan08/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Umar-Khan08/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1227-airplane-seat-assignment-probability](https://github.com/Umar-Khan08/LEETCODE/tree/master/1227-airplane-seat-assignment-probability) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Umar-Khan08/LEETCODE/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Umar-Khan08/LEETCODE/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -326,6 +329,7 @@ This repository stores all my leetcode problems solved.
 | [0455-assign-cookies](https://github.com/Umar-Khan08/LEETCODE/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/Umar-Khan08/LEETCODE/tree/master/0506-relative-ranks) |
 | [0881-boats-to-save-people](https://github.com/Umar-Khan08/LEETCODE/tree/master/0881-boats-to-save-people) |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Umar-Khan08/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1051-height-checker](https://github.com/Umar-Khan08/LEETCODE/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Umar-Khan08/LEETCODE/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -576,6 +580,7 @@ This repository stores all my leetcode problems solved.
 ## Geometry
 |  |
 | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Umar-Khan08/LEETCODE/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Design
 |  |
@@ -649,6 +654,7 @@ This repository stores all my leetcode problems solved.
 | [0239-sliding-window-maximum](https://github.com/Umar-Khan08/LEETCODE/tree/master/0239-sliding-window-maximum) |
 | [0451-sort-characters-by-frequency](https://github.com/Umar-Khan08/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/Umar-Khan08/LEETCODE/tree/master/0506-relative-ranks) |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Umar-Khan08/LEETCODE/tree/master/1046-last-stone-weight) |
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 ## Tournament Sort
@@ -873,4 +879,9 @@ This repository stores all my leetcode problems solved.
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
