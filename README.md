@@ -100,6 +100,7 @@ This repository stores all my leetcode problems solved.
 | [3674-minimum-operations-to-equalize-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Umar-Khan08/LEETCODE/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Umar-Khan08/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Umar-Khan08/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Umar-Khan08/LEETCODE/tree/master/3898-find-the-degree-of-each-vertex) |
 | [4020-elevator-requests-i](https://github.com/Umar-Khan08/LEETCODE/tree/master/4020-elevator-requests-i) |
 ## Hash Table
@@ -147,6 +148,7 @@ This repository stores all my leetcode problems solved.
 | [2965-find-missing-and-repeated-values](https://github.com/Umar-Khan08/LEETCODE/tree/master/2965-find-missing-and-repeated-values) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Umar-Khan08/LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Umar-Khan08/LEETCODE/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/Umar-Khan08/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3941-password-strength](https://github.com/Umar-Khan08/LEETCODE/tree/master/3941-password-strength) |
 ## Divide and Conquer
 |  |
@@ -197,6 +199,7 @@ This repository stores all my leetcode problems solved.
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 | [3360-stone-removal-game](https://github.com/Umar-Khan08/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Umar-Khan08/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [4020-elevator-requests-i](https://github.com/Umar-Khan08/LEETCODE/tree/master/4020-elevator-requests-i) |
 ## Binary Search
 |  |
@@ -346,6 +349,7 @@ This repository stores all my leetcode problems solved.
 | [2094-finding-3-digit-even-numbers](https://github.com/Umar-Khan08/LEETCODE/tree/master/2094-finding-3-digit-even-numbers) |
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2733-neither-minimum-nor-maximum) |
+| [3842-toggle-light-bulbs](https://github.com/Umar-Khan08/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Quicksort
 |  |
 | ------- |
