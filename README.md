@@ -76,6 +76,7 @@ This repository stores all my leetcode problems solved.
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Umar-Khan08/LEETCODE/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1920-build-array-from-permutation](https://github.com/Umar-Khan08/LEETCODE/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Umar-Khan08/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Umar-Khan08/LEETCODE/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -318,6 +319,7 @@ This repository stores all my leetcode problems solved.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Umar-Khan08/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 ## Sorting
 |  |
 | ------- |
@@ -670,6 +672,7 @@ This repository stores all my leetcode problems solved.
 | [0506-relative-ranks](https://github.com/Umar-Khan08/LEETCODE/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Umar-Khan08/LEETCODE/tree/master/1046-last-stone-weight) |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 ## Tournament Sort
 |  |
