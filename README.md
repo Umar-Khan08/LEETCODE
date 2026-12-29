@@ -87,6 +87,7 @@ This repository stores all my leetcode problems solved.
 | [2104-sum-of-subarray-ranges](https://github.com/Umar-Khan08/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2109-adding-spaces-to-a-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/2109-adding-spaces-to-a-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Umar-Khan08/LEETCODE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Umar-Khan08/LEETCODE/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
@@ -320,6 +321,7 @@ This repository stores all my leetcode problems solved.
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Sorting
 |  |
 | ------- |
@@ -673,6 +675,7 @@ This repository stores all my leetcode problems solved.
 | [0973-k-closest-points-to-origin](https://github.com/Umar-Khan08/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/Umar-Khan08/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 ## Tournament Sort
 |  |
