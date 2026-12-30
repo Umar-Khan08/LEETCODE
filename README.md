@@ -92,6 +92,7 @@ This repository stores all my leetcode problems solved.
 | [2295-replace-elements-in-an-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Umar-Khan08/LEETCODE/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Umar-Khan08/LEETCODE/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/Umar-Khan08/LEETCODE/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Umar-Khan08/LEETCODE/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2733-neither-minimum-nor-maximum) |
@@ -324,6 +325,7 @@ This repository stores all my leetcode problems solved.
 | [1903-largest-odd-number-in-string](https://github.com/Umar-Khan08/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2208-minimum-operations-to-halve-array-sum) |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/Umar-Khan08/LEETCODE/tree/master/2530-maximal-score-after-applying-k-operations) |
 ## Sorting
 |  |
 | ------- |
@@ -680,6 +682,7 @@ This repository stores all my leetcode problems solved.
 | [1046-last-stone-weight](https://github.com/Umar-Khan08/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/Umar-Khan08/LEETCODE/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/Umar-Khan08/LEETCODE/tree/master/2208-minimum-operations-to-halve-array-sum) |
+| [2530-maximal-score-after-applying-k-operations](https://github.com/Umar-Khan08/LEETCODE/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2679-sum-in-a-matrix](https://github.com/Umar-Khan08/LEETCODE/tree/master/2679-sum-in-a-matrix) |
 ## Tournament Sort
 |  |
