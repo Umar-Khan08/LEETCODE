@@ -887,6 +887,7 @@ This repository stores all my leetcode problems solved.
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Umar-Khan08/LEETCODE/tree/master/1791-find-center-of-star-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Umar-Khan08/LEETCODE/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Iterator
 |  |
